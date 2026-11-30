@@ -1,0 +1,36 @@
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using 172.28.0.10. Set the 'ServerName' directive globally to suppress this message
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using 172.28.0.10. Set the 'ServerName' directive globally to suppress this message
+[Mon Nov 30 14:06:03.727437 2026] [mpm_event:notice] [pid 1:tid 140146035475584] AH00489: Apache/2.4.49 (Unix) configured -- resuming normal operations
+[Mon Nov 30 14:06:03.727545 2026] [core:notice] [pid 1:tid 140146035475584] AH00094: Command line: 'httpd -D FOREGROUND'
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "GET / HTTP/1.0" 200 45
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "GET / HTTP/1.1" 200 45
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "GET /robots.txt HTTP/1.1" 404 196
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "PROPFIND / HTTP/1.1" 405 225
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "POST /sdk HTTP/1.1" 404 196
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "GET /.git/HEAD HTTP/1.1" 404 196
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "OPTIONS / HTTP/1.1" 200 -
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "PROPFIND / HTTP/1.1" 405 225
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "GET /nmaplowercheck1796047855 HTTP/1.1" 404 196
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "GET / HTTP/1.0" 200 45
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "OPTIONS / HTTP/1.1" 200 -
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "GET /evox/about HTTP/1.1" 404 196
+[Mon Nov 30 14:10:55.658024 2026] [core:error] [pid 8:tid 140145781106432] [client 172.28.0.1:40008] AH00135: Invalid method in request NPQT / HTTP/1.1
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "NPQT / HTTP/1.1" 501 203
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "PROPFIND / HTTP/1.1" 405 225
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "GET /favicon.ico HTTP/1.1" 404 196
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "POST / HTTP/1.1" 200 45
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "GET /HNAP1 HTTP/1.1" 404 196
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "OPTIONS / HTTP/1.1" 200 -
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "OPTIONS / HTTP/1.1" 200 -
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "GET / HTTP/1.1" 200 45
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "OPTIONS / HTTP/1.1" 200 -
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "OPTIONS / HTTP/1.1" 200 -
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "OPTIONS / HTTP/1.1" 200 -
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "OPTIONS / HTTP/1.1" 200 -
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "OPTIONS / HTTP/1.1" 200 -
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "OPTIONS / HTTP/1.1" 200 -
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "OPTIONS / HTTP/1.1" 200 -
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "GET / HTTP/1.0" 200 45
+172.28.0.1 - - [30/Nov/2026:14:10:55 +0000] "GET / HTTP/1.1" 200 45
+172.28.0.1 - - [30/Nov/2026:14:16:36 +0000] "GET /cgi-bin/.%%32%65/.%%32%65/.%%32%65/.%%32%65/.%%32%65/etc/passwd HTTP/1.1" 403 199
+[Mon Nov 30 14:16:36.196932 2026] [authz_core:error] [pid 9:tid 140145579779840] [client 172.28.0.1:42483] AH01630: client denied by server configuration: /etc/passwd

@@ -1,0 +1,23 @@
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-11-30 09:10 -0500
+Nmap scan report for 172.28.0.10
+Host is up (0.0000090s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    Apache httpd 2.4.49 ((Unix))
+|_http-title: Site doesn't have a title (text/html).
+|_http-server-header: Apache/2.4.49 (Unix)
+| http-methods: 
+|_  Potentially risky methods: TRACE
+MAC Address: C2:72:B6:ED:94:E5 (Unknown)
+
+Nmap scan report for 172.28.0.20
+Host is up (0.0000090s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    nginx 1.31.10
+|_http-server-header: nginx/1.31.10
+|_http-title: Welcome to nginx!
+MAC Address: 1A:A6:4E:BC:6C:12 (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 2 IP addresses (2 hosts up) scanned in 7.30 seconds

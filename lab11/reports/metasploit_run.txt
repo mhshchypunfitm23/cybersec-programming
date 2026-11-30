@@ -1,0 +1,10 @@
+[0m[1m[34m[*][0m Setting default action [32mCHECK_TRAVERSAL[0m - view all 3 actions with the [32mshow actions[0m command
+[0mRHOSTS => 172.28.0.10
+[0mRPORT => 80
+[0m[1m[33m[!][0m Changing the SSL option's value may require changing RPORT!
+SSL => false
+[0mFILEPATH => /etc/passwd
+[0m[1m[31m[-][0m http://172.28.0.10:80 - The target is not vulnerable to CVE-2021-42013.
+[1m[34m[*][0m Scanned 1 of 1 hosts (100% complete)
+[1m[34m[*][0m Auxiliary module execution completed
+[0m
