@@ -1,0 +1,12 @@
+Checking src/fixed_app.c ...
+src/fixed_app.c:5:6: style: The function 'process_username' should have static linkage since it is not used outside of its translation unit. [staticFunction]
+void process_username(const char *input) {
+     ^
+src/fixed_app.c:11:6: style: The function 'log_message' should have static linkage since it is not used outside of its translation unit. [staticFunction]
+void log_message(const char *msg) {
+     ^
+src/fixed_app.c:15:6: style: The function 'dynamic_memory_demo' should have static linkage since it is not used outside of its translation unit. [staticFunction]
+void dynamic_memory_demo() {
+     ^
+nofile:0:0: information: Active checkers: 121/189 (use --checkers-report=<filename> to see details) [checkersReport]
+

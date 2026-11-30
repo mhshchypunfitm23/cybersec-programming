@@ -1,0 +1,36 @@
+Checking src/vuln_app.c ...
+src/vuln_app.c:7:12: error: Buffer is accessed out of bounds: buffer [bufferAccessOutOfBounds]
+    strcpy(buffer, input);
+           ^
+src/vuln_app.c:12:5: error: printf format string requires 2 parameters but only 0 are given. [wrongPrintfScanfArgNum]
+    printf(msg);
+    ^
+src/vuln_app.c:21:32: error: Dereferencing 'ptr' after it is deallocated / released [deallocuse]
+    printf("After free: %s\n", ptr);
+                               ^
+src/vuln_app.c:25:1: error: Memory leak: leak [memleak]
+}
+^
+src/vuln_app.c:24:12: warning: If memory allocation fails, then there is a possible null pointer dereference: leak [nullPointerOutOfMemory]
+    strcpy(leak, "Leaked sensitive buffer");
+           ^
+src/vuln_app.c:23:32: note: Assuming allocation function fails
+    char *leak = (char *)malloc(64);
+                               ^
+src/vuln_app.c:23:18: note: Assignment 'leak=(char*)malloc(64)', assigned value is 0
+    char *leak = (char *)malloc(64);
+                 ^
+src/vuln_app.c:24:12: note: Null pointer dereference
+    strcpy(leak, "Leaked sensitive buffer");
+           ^
+src/vuln_app.c:5:6: style: The function 'process_username' should have static linkage since it is not used outside of its translation unit. [staticFunction]
+void process_username(const char *input) {
+     ^
+src/vuln_app.c:11:6: style: The function 'log_message' should have static linkage since it is not used outside of its translation unit. [staticFunction]
+void log_message(const char *msg) {
+     ^
+src/vuln_app.c:16:6: style: The function 'dynamic_memory_demo' should have static linkage since it is not used outside of its translation unit. [staticFunction]
+void dynamic_memory_demo() {
+     ^
+nofile:0:0: information: Active checkers: 121/189 (use --checkers-report=<filename> to see details) [checkersReport]
+
