@@ -1,0 +1,40 @@
+17846 execve("./samples/dropper_bin", ["./samples/dropper_bin"], 0x7ffe88cecf88 /* 57 vars */) = 0
+17846 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+17846 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+17846 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+17847 execve("/bin/sh", ["sh", "-c", "--", "mkdir -p /tmp/sandbox_lab9"], 0x7ffdcc5d5f68 /* 57 vars */) = 0
+17847 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+17847 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+17847 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+17847 newfstatat(AT_FDCWD, "/home/kali/cybersec-programming/lab9-10", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+17847 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+17847 newfstatat(AT_FDCWD, "/home/kali/.local/bin/mkdir", 0x7fffb7717360, 0) = -1 ENOENT (No such file or directory)
+17847 newfstatat(AT_FDCWD, "/usr/local/sbin/mkdir", 0x7fffb7717360, 0) = -1 ENOENT (No such file or directory)
+17847 newfstatat(AT_FDCWD, "/usr/sbin/mkdir", 0x7fffb7717360, 0) = -1 ENOENT (No such file or directory)
+17847 newfstatat(AT_FDCWD, "/sbin/mkdir", 0x7fffb7717360, 0) = -1 ENOENT (No such file or directory)
+17847 newfstatat(AT_FDCWD, "/usr/local/bin/mkdir", 0x7fffb7717360, 0) = -1 ENOENT (No such file or directory)
+17847 newfstatat(AT_FDCWD, "/usr/bin/mkdir", {st_mode=S_IFREG|0755, st_size=88520, ...}, 0) = 0
+17848 execve("/usr/bin/mkdir", ["mkdir", "-p", "/tmp/sandbox_lab9"], 0x55c6d6c1dcc8 /* 57 vars */) = 0
+17848 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+17848 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+17848 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libselinux.so.1", O_RDONLY|O_CLOEXEC) = 3
+17848 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+17848 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3
+17848 statfs("/sys/fs/selinux", 0x7ffe440d2d20) = -1 ENOENT (No such file or directory)
+17848 statfs("/selinux", 0x7ffe440d2d20) = -1 ENOENT (No such file or directory)
+17848 openat(AT_FDCWD, "/proc/filesystems", O_RDONLY|O_CLOEXEC) = 3
+17848 access("/etc/selinux/config", F_OK) = -1 ENOENT (No such file or directory)
+17848 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3
+17848 mkdir("/tmp", 0777)               = -1 EEXIST (File exists)
+17848 chdir("/tmp")                     = 0
+17848 mkdir("sandbox_lab9", 0777)       = 0
+17848 +++ exited with 0 +++
+17847 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=17848, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+17847 +++ exited with 0 +++
+17846 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=17847, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+17846 openat(AT_FDCWD, "/tmp/sandbox_lab9/.hidden_payload.dat", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3
+17846 openat(AT_FDCWD, "/tmp/sandbox_lab9/persistence_autostart.conf", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3
+17846 socket(AF_INET, SOCK_STREAM, IPPROTO_IP) = 3
+17846 setsockopt(3, SOL_SOCKET, SO_SNDTIMEO_OLD, "\1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 16) = 0
+17846 connect(3, {sa_family=AF_INET, sin_port=htons(8080), sin_addr=inet_addr("148.51.100.42")}, 16) = -1 EINPROGRESS (Operation now in progress)
+17846 +++ exited with 0 +++

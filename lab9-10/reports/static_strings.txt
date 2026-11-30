@@ -1,0 +1,10 @@
+socket
+connect
+MALWARE_SIM_DROPPER_V1.0
+mkdir -p /tmp/sandbox_lab9
+/tmp/sandbox_lab9/.hidden_payload.dat
+/tmp/sandbox_lab9/persistence_autostart.conf
+[Autostart]
+Exec=/tmp/sandbox_lab9/.hidden_payload.dat
+connect@GLIBC_2.2.5
+socket@GLIBC_2.2.5
