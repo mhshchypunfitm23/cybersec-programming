@@ -1,0 +1,23 @@
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-02 08:03 -0500
+Nmap scan report for 172.29.0.10
+Host is up (0.000039s latency).
+
+PORT     STATE  SERVICE  VERSION
+8000/tcp closed http-alt
+8080/tcp open   http     Werkzeug httpd 3.1.9 (Python 3.11.18)
+|_http-server-header: Werkzeug/3.1.9 Python/3.11.18
+|_http-title: Site doesn't have a title (text/html; charset=utf-8).
+MAC Address: B2:A8:03:3E:34:26 (Unknown)
+
+Nmap scan report for 172.30.0.20
+Host is up (0.000068s latency).
+
+PORT     STATE  SERVICE    VERSION
+8000/tcp open   http       SimpleHTTPServer 0.6 (Python 3.11.18)
+|_http-title: Directory listing for /
+|_http-server-header: SimpleHTTP/0.6 Python/3.11.18
+8080/tcp closed http-proxy
+MAC Address: 52:51:A0:32:A1:14 (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 2 IP addresses (2 hosts up) scanned in 13.77 seconds
