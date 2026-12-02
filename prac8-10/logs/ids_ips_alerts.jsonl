@@ -1,0 +1,4 @@
+{"ts": "2026-12-02T13:53:40Z", "severity": "HIGH", "sid": 1000003, "alert": "HTTP Login Brute-Force Attempt (user=admin)", "src_ip": "172.31.0.1", "action": "BLOCK_AND_ALERT"}
+{"ts": "2026-12-02T13:53:40Z", "severity": "CRITICAL", "sid": 1000099, "alert": "IPS DROP: Blocked malicious source IP", "src_ip": "172.31.0.1", "action": "DROP"}
+{"ts": "2026-12-02T13:53:40Z", "severity": "CRITICAL", "sid": 1000099, "alert": "IPS DROP: Blocked malicious source IP", "src_ip": "172.31.0.1", "action": "DROP"}
+{"ts": "2026-12-02T13:53:40Z", "severity": "CRITICAL", "sid": 1000099, "alert": "IPS DROP: Blocked malicious source IP", "src_ip": "172.31.0.1", "action": "DROP"}
